@@ -1,0 +1,1 @@
+# diesel-generator-registry
